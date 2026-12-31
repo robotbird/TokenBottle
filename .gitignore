@@ -1,0 +1,8 @@
+# 构建产物
+app/build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+.DS_Store
