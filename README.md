@@ -20,12 +20,9 @@
 
 </div>
 
-<br />
+https://github.com/user-attachments/assets/cdc0062e-00a3-4aa1-b3fb-e347813c90f2
 
-<div align="center">
-  <img src="screenshot/containers-dark.png" width="820" alt="TokenBottle — test tube and bottle: idle, low level, sloshing while dragged" />
-  <p><sub>Actual offscreen output of the shader: Zhipu Coding Plan tube · ChatGPT/Codex bottle · low level · surface tilted mid-drag</sub></p>
-</div>
+<p align="center"><sub>Watch the liquid slosh as you drag a bottle and the level drop as you use your quota.</sub></p>
 
 ## ✨ Features
 
@@ -62,6 +59,11 @@
 </details>
 
 ## 🖼️ Screenshots
+
+<div align="center">
+  <img src="screenshot/containers-dark.png" width="820" alt="TokenBottle — test tube and bottle: idle, low level, sloshing while dragged" />
+  <p><sub>Actual offscreen output of the shader: Zhipu Coding Plan tube · ChatGPT/Codex bottle · low level · surface tilted mid-drag</sub></p>
+</div>
 
 <div align="center">
   <img src="screenshot/containers-light.png" width="760" alt="TokenBottle — light desktop" />

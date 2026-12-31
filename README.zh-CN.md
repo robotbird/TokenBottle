@@ -20,12 +20,9 @@
 
 </div>
 
-<br />
+https://github.com/user-attachments/assets/9f6643bc-60a4-4b0e-8b5f-ea3676645152
 
-<div align="center">
-  <img src="screenshot/containers-dark.png" width="820" alt="TokenBottle — 试管与酒瓶：空闲、低液位、拖拽晃动" />
-  <p><sub>着色器离屏渲染的真实输出：智谱 Coding Plan 试管 · ChatGPT/Codex 酒瓶 · 低液位 · 拖拽中的液面倾斜</sub></p>
-</div>
+<p align="center"><sub>拖动瓶子，液面随之晃动。消耗额度时，气泡升起，液位下降。</sub></p>
 
 ## ✨ 特性
 
@@ -62,6 +59,11 @@
 </details>
 
 ## 🖼️ 界面
+
+<div align="center">
+  <img src="screenshot/containers-dark.png" width="820" alt="TokenBottle — 试管与酒瓶：空闲、低液位、拖拽晃动" />
+  <p><sub>着色器离屏渲染的真实输出：智谱 Coding Plan 试管 · ChatGPT/Codex 酒瓶 · 低液位 · 拖拽中的液面倾斜</sub></p>
+</div>
 
 <div align="center">
   <img src="screenshot/containers-light.png" width="760" alt="TokenBottle — 浅色桌面" />
