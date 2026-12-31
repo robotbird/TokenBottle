@@ -14,7 +14,7 @@ final class KimiCodingQuota: QuotaSource {
     private let userAgent: String
     private let session = URLSession(configuration: .ephemeral)
 
-    static let defaultUserAgent = "TokenBottle/0.2"
+    static let defaultUserAgent = "TokenBottle/0.1.0"
     static let kimiCLIUserAgent = "KimiCLI/1.6"
 
     init(key: String, userAgent: String? = nil) {

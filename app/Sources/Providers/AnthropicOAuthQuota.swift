@@ -83,7 +83,7 @@ final class AnthropicOAuthQuota: QuotaSource {
         req.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         req.setValue(Self.betaHeader, forHTTPHeaderField: "anthropic-beta")
         req.setValue("application/json", forHTTPHeaderField: "Accept")
-        req.setValue("TokenBottle/0.2", forHTTPHeaderField: "User-Agent")
+        req.setValue("TokenBottle/0.1.0", forHTTPHeaderField: "User-Agent")
         req.timeoutInterval = 15
         session.dataTask(with: req) { data, resp, err in
             let done = { (r: Result<AccountSnapshot, Error>) in DispatchQueue.main.async { completion(r) } }

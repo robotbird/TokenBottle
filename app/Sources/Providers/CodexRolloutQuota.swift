@@ -69,7 +69,7 @@ final class CodexRolloutQuota: QuotaSource {
             data.append(0x0A)
             try input.fileHandleForWriting.write(contentsOf: data)
         }
-        try send(["id": 1, "method": "initialize", "params": ["clientInfo": ["name": "tokenbottle", "version": "0.2"]]])
+        try send(["id": 1, "method": "initialize", "params": ["clientInfo": ["name": "tokenbottle", "version": "0.1.0"]]])
         var pending = Data()
         while true {
             let chunk = output.fileHandleForReading.availableData

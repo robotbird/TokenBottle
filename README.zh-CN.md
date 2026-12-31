@@ -12,7 +12,7 @@
 [![Swift 6](https://img.shields.io/badge/Swift-6-F05138.svg?logo=swift&logoColor=white)](https://swift.org)
 [![Metal](https://img.shields.io/badge/Metal-着色器运行时编译-F05138.svg)](app/Sources/Shaders/Liquid.metal)
 [![Build](https://img.shields.io/badge/build-swiftc%20·%20CLT%20·%20无需%20Xcode-339933.svg)](app/build.sh)
-[![Version](https://img.shields.io/badge/version-0.2-blue.svg)](app/Info.plist)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](app/Info.plist)
 
 [快速开始](#-快速开始) · [特性](#-特性) · [支持的账户](#-支持的账户) · [架构](#-架构) · [设计文档](docs/PRD.md)
 

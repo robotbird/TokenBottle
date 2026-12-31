@@ -12,7 +12,7 @@
 [![Swift 6](https://img.shields.io/badge/Swift-6-F05138.svg?logo=swift&logoColor=white)](https://swift.org)
 [![Metal](https://img.shields.io/badge/Metal-runtime%20compiled%20shaders-F05138.svg)](app/Sources/Shaders/Liquid.metal)
 [![Build](https://img.shields.io/badge/build-swiftc%20·%20CLT%20·%20no%20Xcode-339933.svg)](app/build.sh)
-[![Version](https://img.shields.io/badge/version-0.2-blue.svg)](app/Info.plist)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](app/Info.plist)
 
 [Quick Start](#-quick-start) · [Features](#-features) · [Supported Accounts](#-supported-accounts) · [Architecture](#-architecture) · [Design Docs](docs/PRD.md)
 
